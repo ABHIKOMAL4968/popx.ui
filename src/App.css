@@ -1,0 +1,78 @@
+.mobile-container {
+  width: 375px;
+  min-height: 100vh;
+  background: #f7f8f9;
+  position: relative;
+}
+
+.page-padding {
+  padding: 24px 20px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1d2226;
+}
+
+.sub-heading {
+  color: #7b7b7b;
+  margin-top: 12px;
+  line-height: 1.5;
+  font-size: 18px;
+}
+
+.button-spacing {
+  margin-top: 12px;
+}
+
+.bottom-content {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.profile-header {
+  background: #ffffff;
+  padding: 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.profile-content {
+  padding: 20px;
+}
+
+.profile-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-user img {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info h3 {
+  font-size: 18px;
+}
+
+.profile-info p {
+  color: #555;
+  margin-top: 4px;
+}
+
+.profile-description {
+  margin-top: 24px;
+  line-height: 1.8;
+  color: #1d2226;
+}
+
+.dashed-divider {
+  margin-top: 24px;
+  border: 1px dashed #d8d8d8;
+}
